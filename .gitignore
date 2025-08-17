@@ -1,0 +1,56 @@
+# Файлы IDE (IntelliJ, Android Studio)
+.idea/
+*.iml
+*.ipr
+*.iws
+.gradle/
+.navigation/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Файлы сборки Gradle
+build/
+out/
+bin/
+gen/
+.gradle/
+
+# Кэш Gradle
+.gradle/caches/
+!gradle-wrapper.jar
+
+# Локальные настройки Gradle
+.gradle/local.properties
+
+# Файлы зависимостей
+**/*.class
+**/*.log
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
+
+# Файлы окружения и настроек
+*.env
+*.bak
+*.swp
+*.swo
+
+# Файлы тестовых отчетов и покрытия
+**/test-results/
+**/reports/
+**/coverage/
+*.lcov
+
+# Файлы логов
+*.log
+logs/
+
+# Временные файлы
+*.tmp
+*.temp
+*~
+~$*
